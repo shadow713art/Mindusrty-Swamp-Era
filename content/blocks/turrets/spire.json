@@ -1,0 +1,98 @@
+{
+"type": "itemTurret",
+"size": 2,
+"name": "Spire",
+"heatColor": "ff932eg2",
+"health": 400,
+"squareSprite": false,
+"range": 150,
+"rotateSpeed": 10
+"researchCost": [
+    "hlorolite/150",
+	"silver/80"
+],
+"reload": 35,
+"drawer": {
+    "type": "drawTurret",
+	"basePrefix": "sw-"
+},
+"coolant": {
+  "type": "ConsumeCoolant",
+  "allowGas": false,
+  "allowLiquid": true,
+  "amount": 0.2
+},
+"shots": 1,
+"recoilAmount": 1,
+"ammoTypes": {
+  "silver": {
+    "type": "BasicBulletType",
+    "speed": 6,
+    "lifetime": 25,
+    "damage": 20,
+    "width": 10,
+	"trailWidth": 2.5,
+	"trailLength": 5,
+    "height": 16,
+    "frontColor": "bccfcd",
+    "backColor": "acbdbb",
+	"trailColor": "acbdbb"
+	"fragVelocityMin": 0,
+	"fragVelocityMax": 0,
+    "fragLifeMin": 1,
+	"fragLifeMax": 1,
+    "fragRandomSpread": 0,
+	"fragSpread": 0,
+    "fragAngle": 0,
+    "fragBullets": 1,
+	"fragBullet": {
+	   "type": "laserBulletType",
+       "speed": 0,
+       "lifetime": 35,
+       "damage": 30,
+       "width": 10,
+       "length": 20,
+       "color": "acbdbb"
+       }
+  },
+  "croniumite": {
+    "type": "BasicBulletType",
+    "speed": 6,
+    "lifetime": 26,
+    "damage": 30,
+    "width": 10,
+    "height": 15,
+	"status": "burning",
+	"trailWidth": 2.5,
+	"trailLength": 4.9,
+	"ammoMultiplier": 3,
+    "frontColor": "e38c71",
+	"backColor": "af5a40",
+	"trailColor": "af5a40",
+	"fragVelocityMin": 0,
+	"fragVelocityMax": 0,
+    "fragLifeMin": 1,
+	"fragLifeMax": 1,
+    "fragRandomSpread": 0,
+	"fragSpread": 0,
+    "fragAngle": 0,
+    "fragBullets": 1,
+	"fragBullet": {
+	   "type": "laserBulletType",
+       "speed": 0,
+       "lifetime": 35,
+       "damage": 30,
+       "width": 1,
+       "length": 20,
+       "color": "af5a40"
+       }
+    }
+}
+"category": "turret",
+"requirements": [
+  "silver/60",
+  "hlorolite/90"
+],
+"outlineColor": "343d34",
+"research": "core-leaf"
+}

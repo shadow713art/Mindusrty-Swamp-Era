@@ -1,0 +1,29 @@
+{
+"type": "Conduit",
+"name": "Silver-pipe",
+"leaks": true,
+"description": "no",
+"researchCost": [
+    "silver/150",
+	"brick/50",
+],
+"category": "liquid",
+"health": 75,
+"liquidCapacity": 5,
+"liquidPressure": 1,
+"bridgeReplacement": "hlorolite-bridge",
+"junctionReplacement": "pipe-cross",
+"requirements": [
+    "silver/2",
+],
+"research": {
+    "parent": "pump1",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

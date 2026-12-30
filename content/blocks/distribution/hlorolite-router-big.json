@@ -1,0 +1,27 @@
+{
+"type": "Router",
+"name": "hlorolite-router-big",
+"description": "no",
+"size": 2,
+"category": "distribution",
+"squareSprite": false,
+"researchCost": [
+    "hlorolite/100",
+	"silver/100",
+],
+"speed": 5,
+"health": 120,
+"requirements": [
+    "hlorolite/16",
+],
+"research": {
+    "parent": "hlorolite-router",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

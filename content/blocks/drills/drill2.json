@@ -1,0 +1,31 @@
+{
+"name": "Drill1",
+"description": "a first drill",
+"type": "Drill",
+"researchCost": [
+    "hlorolite/150",
+	"brick/90",
+],
+"size": 3,
+"health": 200,
+"consumes": {
+    "power": 0.2,
+},
+"tier": 3,
+"drillTime": 760,
+"hasPower": true,
+"requirements": [
+    "hlorolite/30",
+	"brick/15",
+],
+"research": {
+    "parent": "drill1",
+    "objectives": [
+        {
+            "type": "onSector",
+            "preset": "Test",
+        },
+    ],
+},
+"category": "production"
+}

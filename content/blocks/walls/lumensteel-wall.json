@@ -1,0 +1,19 @@
+{
+"type": "regenProjector",
+"name": "Lumensteel Wall",
+"description": "no",
+"category": "defense",
+"size": 1,
+"hasPower": false,
+"hasItems": false,
+"armor": 5,
+"health": 900,
+"requirements": [
+    "lumensteel/6",
+],
+"range": 2,
+"optionalUseTime": 60,
+"healPercent": 0.016,
+"absorbLasers": true,
+"research": "valranium-wall"
+}

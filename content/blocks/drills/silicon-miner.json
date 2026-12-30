@@ -1,0 +1,54 @@
+{
+  "type": "AttributeCrafter",
+  "health": 200,
+  "outputItem": "silicon/6"
+  "baseEfficiency": 0,
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawRegion",
+        "suffix": "-rotator",
+        "rotateSpeed": 6,
+        "spinSprite": true
+      },
+      {
+        "type": "DrawRegion",
+        "suffix": "-top"
+      }
+    ]
+  },
+  "size": 2,
+  "requirements": [
+    "hlorolite/90",
+    "silver/70",
+  ],
+  "hasPower": true,
+  "craftTime": 120,
+  "minEfficiency": 0.1,
+  "hasItems": true,
+  "attribute": "krem",
+  "consumes": {
+    "power": 1.5,
+    "items": {
+      "items": [{ "item": "swamp-clay", "amount": 4 }]
+    },
+  },
+  "category": "production",
+  "research": {
+    "parent": "drill1",
+    "objectives": [
+        {
+            "type": "onSector",
+            "preset": "Test",
+        },
+    ],
+},
+"researchCost": [
+    "hlorolite/100",
+	"silver/250",
+],
+}

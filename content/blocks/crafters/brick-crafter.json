@@ -1,0 +1,58 @@
+{
+  "type": "GenericCrafter",
+  "health": 300,
+  "craftEffect": "smeltsmoke",
+  "outputItem": "brick/3",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+	  {
+	  "type": "DrawFlame",
+	    "under": false,
+	    "flameRadius": 5,
+        "flameRadiusIn": 3,
+        "flameRadiusScl": 6.0,
+        "flameRadiusMag": 2.5,
+        "flameRadiusInMag": 2,
+	    "flameColor": "f0d182",
+	  },
+      {
+        "type": "DrawGlowRegion",
+        "suffix": "-top"
+      }
+    ]
+  },
+  "size": 3,
+  "requirements": [
+    "hlorolite/120",
+    "silver/100",
+	"silicon/110",
+  ],
+  "hasPower": true,
+  "craftTime": 180,
+  "hasItems": true,
+  "consumes": {
+    "power": 2,
+    "items": {
+      "items": [{ "item": "swamp-clay", "amount": 4 }]
+    },
+  },
+  "category": "crafting",
+  "research": {
+    "parent": "core-leaf",
+    "objectives": [
+        {
+            "type": "onSector",
+            "preset": "Test",
+        },
+    ],
+},
+"researchCost": [
+    "hlorolite/200",
+	"silver/300",
+	"silicon/260",
+],
+}

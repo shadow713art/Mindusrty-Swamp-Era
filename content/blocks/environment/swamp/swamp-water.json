@@ -1,0 +1,11 @@
+{
+"type": "floor",
+"name": "sw",
+"variants": 1,
+"status": "muddy",
+"statusDuration": 120,
+"isLiquid": true,
+"liquidDrop": "swamp-water",
+"itemDrop": "swamp-clay",
+"cacheLayer": "water"
+}

@@ -1,0 +1,23 @@
+{
+"type": "shieldWall",
+"name": "swamp-wall",
+"description": "no",
+"category": "defense",
+"size": 1,
+"armor": 10,
+"hasPower": true,
+"conductivePower": true,
+"consumes": {
+    "power": 0.16,
+},
+"shieldHealth": 500,
+"regenSpeed": 1,
+"breakCooldown": 600,
+"health": 1000,
+"requirements": [
+    "swamp-alloy/6",
+	"mossfabric/8",
+	"silver/4",
+],
+"research": "lumensteel-wall",
+}

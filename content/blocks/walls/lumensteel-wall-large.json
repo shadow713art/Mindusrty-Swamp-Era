@@ -1,0 +1,19 @@
+{
+"type": "regenProjector",
+"name": "Big Lumensteel Wall",
+"description": "no",
+"category": "defense",
+"size": 2,
+"hasPower": false,
+"hasItems": false,
+"armor": 5,
+"health": 3700,
+"requirements": [
+    "lumensteel/24",
+],
+"range": 3,
+"optionalUseTime": 60,
+"healPercent": 0.016,
+"absorbLasers": true,
+"research": "lumensteel-wall"
+}

@@ -1,0 +1,28 @@
+{
+"type": "wall",
+"name": "Big Thanderite Wall",
+"description": "no",
+"category": "defense",
+"size": 2,
+"armor": 5,
+"lightningChance": 0.1,
+"lightningColor": "795191",
+"lightningDamage": 12,
+"lightningLength": 11,
+"health": 4000,
+"requirements": [
+    "thanderite/24",
+	"valranium/4",
+],
+"destroyBullet": {
+    "type": "LightningBulletType",
+    "speed": 3,
+    "damage": 35,
+	"lifetime": 30,
+    "width": 1,
+	"angle": 0,
+    "height": 30,
+    "color": "3b179c",
+},
+"research": "thanderite-wall",
+}

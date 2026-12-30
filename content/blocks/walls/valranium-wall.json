@@ -1,0 +1,27 @@
+{
+"type": "wall",
+"name": "Valranium Wall",
+"description": "no",
+"category": "defense",
+"size": 1,
+"armor": 5,
+"lightningChance": 0.05,
+"lightningColor": "fbcc08",
+"lightningDamage": 5,
+"lightningLength": 8,
+"health": 730,
+"requirements": [
+    "valranium/6",
+],
+"destroyBullet": {
+    "type": "LightningBulletType",
+    "speed": 3,
+    "damage": 20,
+	"lifetime": 30,
+    "width": 1,
+	"angle": 0,
+    "height": 30,
+    "color": "ffcf21",
+}
+"research": "hlorolite-wall",
+}

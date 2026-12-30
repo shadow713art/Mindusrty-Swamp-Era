@@ -1,0 +1,13 @@
+{
+"type": "material",
+"name": "swamp-clay",
+"description": "no",
+"color": "826c4b",
+"explosiveness": 0,
+"flammability":  0,
+"radioactivity": 0,
+"hardness": 1,
+"cost": 0,
+"research": "swamp-water",
+"alwaysUnlocked": true,
+}

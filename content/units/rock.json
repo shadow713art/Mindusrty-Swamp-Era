@@ -1,0 +1,41 @@
+{
+"type": "mech",
+"speed": 0.7,
+"fogRadius": 7,
+"rotateSpeed": 7,
+"health": 400,
+"outlineColor": "343d34",
+"armor": 1,
+"canBoost": true,
+"lowAltitude": true,
+"hitSize": 10,
+"drawBody": true,
+"reaserch": "invader-factory",
+"weapons": [
+    {
+    "name": "rock-gun", 
+    "rotate": false,
+    "x": 5.2,
+    "y": 0,
+    "mirror": true,
+    "alternate": true,
+    "reload": 50,
+    "recoil": 2, 
+    "top": false,
+    "bullet": {
+   "type": "BasicBulletType",
+    "speed": 6,
+    "lifetime": 40,
+    "damage": 30,
+	"accel": 0.01,
+    "width": 10,
+	"trailWidth": 2.5,
+	"trailLength": 5,
+    "height": 13,
+    "frontColor": "dac87e",
+    "backColor": "afbd45",
+	"trailColor": "afbd45",
+   }
+  }
+ ]
+}

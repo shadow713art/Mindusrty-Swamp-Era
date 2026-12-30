@@ -1,0 +1,25 @@
+{
+"name": "Drill1",
+"description": "a first drill",
+"type": "Drill",
+"researchCost": [
+    "hlorolite/20",
+],
+"size": 2,
+"health": 100,
+"tier": 2,
+"drillTime": 900,
+"requirements": [
+    {"item": "hlorolite", "amount": 35}
+],
+"research": {
+    "parent": "core-leaf",
+    "objectives": [
+        {
+            "type": "onSector",
+            "preset": "Test",
+        },
+    ],
+},
+"category": "production"
+}

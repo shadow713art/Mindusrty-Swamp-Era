@@ -1,0 +1,31 @@
+{
+"type": "ductBridge",
+"name": "hlorolite-bridge-deep",
+"description": "no",
+"category": "distribution",
+"placeableLiquid": true,
+"researchCost": [
+    "hlorolite/100",
+	"silver/100",
+	"brick/100",
+],
+"squareSprite": false,
+"speed": 5,
+"range": 5,
+"health": 80,
+"requirements": [
+    "hlorolite/6",
+	"silver/10",
+	"brick/8",
+],
+"research": {
+    "parent": "hlorolite-brige",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

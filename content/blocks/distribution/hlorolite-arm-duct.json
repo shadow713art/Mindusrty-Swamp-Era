@@ -1,0 +1,31 @@
+{
+"type": "Duct",
+"name": "hlorolite-duct-arm",
+"leaks": false,
+"description": "no",
+"researchCost": [
+    "hlorolite/100",
+	"valranium/100",
+],
+"category": "distribution",
+"speed": 5,
+"squareSprite": true,
+"health": 120,
+"armor": 1,
+"bridgeReplacement": "hlorolite-bridge",
+"junctionReplacement": "hlorolite-junction",
+"requirements": [
+    "hlorolite/10",
+	"valranium/5",
+],
+"research": {
+    "parent": "hlorolite-duct",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

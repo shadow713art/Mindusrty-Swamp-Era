@@ -1,0 +1,28 @@
+{
+"type": "ductBridge",
+"name": "hlorolite-bridge",
+"description": "no",
+"category": "distribution",
+"researchCost": [
+    "hlorolite/100",
+	"silver/100",
+],
+"squareSprite": false,
+"speed": 5,
+"range": 4,
+"health": 65,
+"requirements": [
+    "hlorolite/6",
+	"silver/2",
+],
+"research": {
+    "parent": "hlorolite-router",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

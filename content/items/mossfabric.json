@@ -1,0 +1,14 @@
+{
+"type": "material",
+"name": "mossfabric",
+"description": "no",
+"color": "587d33",
+"explosiveness": 0,
+"flammability":  0,
+"radioactivity": 0,
+"charge": 0.2,
+"hardness": 4,
+"cost": 0.1,
+"research": "moss",
+"alwaysUnlocked": false
+}

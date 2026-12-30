@@ -1,0 +1,14 @@
+{
+"type": "liquid",
+"name": "Propane",
+"gas": true,
+"gasColor": "466467",
+"description": "no",
+"color": "466467",
+"temperature": 0.1,
+"viscosity": 0,
+"flammability": 0.9,
+"research": "thanderite",
+"flameColor": "3e92cf",
+"explosiveness": 0.2,
+}

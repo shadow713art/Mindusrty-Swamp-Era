@@ -1,0 +1,23 @@
+{
+"type": "shieldWall",
+"name": "swamp-wall",
+"description": "no",
+"category": "defense",
+"size": 2,
+"armor": 10,
+"hasPower": true,
+"conductivePower": true,
+"consumes": {
+    "power": 0.2,
+},
+"shieldHealth": 700,
+"regenSpeed": 1,
+"breakCooldown": 600,
+"health": 4050,
+"requirements": [
+    "swamp-alloy/24",
+	"mossfabric/16",
+	"silver/4",
+],
+"research": "hybird-swamp-wall",
+}

@@ -1,0 +1,12 @@
+{
+"type": "wall",
+"name": "Hlorolite Wall",
+"description": "no",
+"category": "defense",
+"size": 1,
+"health": 490,
+"requirements": [
+    "hlorolite/6",
+],
+"research": "core-leaf",
+}

@@ -1,0 +1,11 @@
+{
+"type": "floor",
+"name": "swd",
+"variants": 1,
+"status": "muddy",
+"statusDuration": 120,
+"isLiquid": true,
+"liquidDrop": "swamp-water",
+"drownTime": 180,
+"cacheLayer": "water",
+}

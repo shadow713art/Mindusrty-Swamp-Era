@@ -1,0 +1,14 @@
+{
+"type": "material",
+"name": "lumensteel",
+"description": "no",
+"color": "258a00",
+"explosiveness": 0,
+"flammability":  0,
+"radioactivity": 0.5,
+"charge": 0.1,
+"hardness": 4,
+"cost": 1.5,
+"research": "silver",
+"alwaysUnlocked": false
+}

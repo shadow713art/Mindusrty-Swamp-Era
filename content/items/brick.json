@@ -1,0 +1,13 @@
+{
+"type": "material",
+"name": "brick",
+"description": "no",
+"color": "946b1b",
+"explosiveness": 0,
+"flammability":  0,
+"radioactivity": 0,
+"hardness": 2,
+"cost": 0.9,
+"research": "swamp-clay",
+"alwaysunlocked": false
+}

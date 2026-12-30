@@ -1,0 +1,10 @@
+{
+"type": "floor",
+"variants": 3,
+"status": "wet",
+"statusDuration": 300,
+"attributes": {
+    "krem": 1,
+},
+"isLiquid": false,
+}

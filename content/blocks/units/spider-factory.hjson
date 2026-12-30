@@ -1,0 +1,39 @@
+{
+"type": "UnitFactory",
+"health": 400,
+"size": 3,
+"consumes": {
+  "power": 1.5,
+},
+"plans": [
+  {
+    "unit": "merui",
+    "time": 680,
+    "requirements": [
+      "silicon/25",
+      "hlorolite/30",
+	  "brick/20",
+    ],
+  },
+],
+"requirements": [
+  "hlorolite/70",
+  "brick/70",
+  "silicon/120",
+],
+"category": "units",
+"research": {
+    "parent": "invader-factory",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+"researchCost": [
+    "hlorolite/200",
+	"brick/300",
+    "silicon/500",
+],
+}

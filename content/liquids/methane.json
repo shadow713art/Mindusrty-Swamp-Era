@@ -1,0 +1,14 @@
+{
+"type": "liquid",
+"name": "Methane",
+"gas": true,
+"gasColor": "799976",
+"description": "no",
+"color": "799976",
+"temperature": 0.1,
+"viscosity": 0,
+"flammability": 0.4,
+"research": "hlorolite",
+"flameColor": "9ecc62",
+"explosiveness": 0,
+}

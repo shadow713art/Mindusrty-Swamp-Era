@@ -1,0 +1,27 @@
+{
+"type": "wall",
+"name": "Big Valranium Wall",
+"description": "no",
+"category": "defense",
+"size": 2,
+"armor": 1,
+"lightningChance": 0.05,
+"lightningColor": "fbcc08",
+"lightningDamage": 10,
+"lightningLength": 10,
+"health": 2950,
+"requirements": [
+    "valranium/24",
+],
+"destroyBullet": {
+    "type": "LightningBulletType",
+    "speed": 3,
+    "damage": 30,
+	"lifetime": 30,
+    "width": 1,
+	"angle": 0,
+    "height": 30,
+    "color": "ffcf21",
+},
+"research": "valranium-wall",
+}

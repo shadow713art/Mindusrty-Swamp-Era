@@ -1,0 +1,13 @@
+{
+"type": "liquid",
+"name": "Swamp water",
+"description": "no",
+"color": "15301a",
+"temperature": 0.1,
+"heatCapacity": 0.1,
+"viscosity": 0.6,
+"flammability": 0,
+"explosiveness": 0,
+"research": "brick",
+"flameColor": "24fa0cc6",
+}

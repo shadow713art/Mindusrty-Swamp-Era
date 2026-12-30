@@ -1,0 +1,25 @@
+{
+"type": "Junction",
+"name": "hlorolite-cross",
+"description": "no",
+"category": "distribution",
+"researchCost": [
+    "hlorolite/100",
+],
+"squareSprite": false,
+"speed": 5,
+"health": 65,
+"requirements": [
+    "hlorolite/2",
+],
+"research": {
+    "parent": "hlorolite-duct",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

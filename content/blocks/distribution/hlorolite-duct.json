@@ -1,0 +1,27 @@
+{
+"type": "duct",
+"name": "hlorolite-duct",
+"description": "no",
+"researchCost": [
+    "hlorolite/10",
+],
+"category": "distribution",
+"speed": 5,
+"squareSprite": true,
+"health": 80,
+"bridgeReplacement": "hlorolite-bridge",
+"junctionReplacement": "hlorolite-junction",
+"requirements": [
+    "hlorolite/1",
+],
+"research": {
+    "parent": "core-leaf",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

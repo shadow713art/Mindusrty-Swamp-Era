@@ -1,0 +1,25 @@
+{
+"type": "CoreBlock",
+"health": 1870,
+"size": 3,
+"name": "Leaf",
+"description": "no",
+"armor": 1,
+"itemCapacity": 3500,
+"squareSprite": false,
+"unitCapModifier": 10,
+"unitType": "gamma",
+"requirements": [
+    "hlorolite/1450",
+	"silver/980",
+	"silicon/1000",
+],
+"category": "effect",
+"research": {
+"root": true,
+"name": "Dagobar",
+"requiresUnlock": false,
+"planet": "Dagobar",
+}
+"alwaysUnlocked": true
+}

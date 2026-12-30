@@ -1,0 +1,26 @@
+{
+"type": "Router",
+"name": "hlorolite-router",
+"description": "no",
+"category": "distribution",
+"squareSprite": false,
+"researchCost": [
+    "hlorolite/100",
+	"silver/100",
+],
+"speed": 5,
+"health": 65,
+"requirements": [
+    "hlorolite/4",
+],
+"research": {
+    "parent": "hlorolite-junction",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

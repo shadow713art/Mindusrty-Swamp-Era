@@ -1,0 +1,82 @@
+{
+"type": "mech",
+"speed": 0.6,
+"fogRadius": 10,
+"rotateSpeed": 6,
+"health": 900,
+"outlineColor": "343d34",
+"armor": 4,
+"canBoost": true,
+"lowAltitude": true,
+"hitSize": 10,
+"drawBody": true,
+"reaserch": "rock",
+"weapons": [
+    {
+    "name": "boulder-gun", 
+    "rotate": false,
+    "x": 6.75,
+    "y": 1,
+    "mirror": true,
+    "alternate": true,
+    "reload": 70,
+    "recoil": 3.5, 
+    "top": false,
+    "bullet": {
+   "type": "BasicBulletType",
+    "speed": 5,
+    "lifetime": 31,
+    "damage": 60,
+	"accel": 0.04,
+    "width": 8,
+	"trailWidth": 2.5,
+	"trailLength": 7,
+    "height": 12,
+    "frontColor": "dac87e",
+    "backColor": "afbd45",
+	"trailColor": "afbd45",
+    "pierceCap": 1,
+	"fragVelocityMax": 1.2,
+	"fragLifeMax": 1.2,
+    "fragRandomSpread": 360,
+    "fragAngle": 0,
+	"fragOnHit": true,
+    "fragBullets": 6,
+	"fragBullet": {
+	  "type": "BasicBulletType",
+    "speed": 1,
+    "damage": 10,
+	"lifetime": 20,
+    "width": 8,
+    "height": 8,
+	"drag": 0.06,
+	"trailWidth": 2,
+	"trailLength": 1,
+    "frontColor": "dac87e",
+    "backColor": "afbd45",
+	"trailColor": "afbd45"
+    }
+    }
+    },
+    {
+    "name": "stan-wep", 
+    "rotate": true,
+    "x": 0,
+    "y": 1.25,
+    "mirror": false,
+    "reload": 500,
+    "recoil": 4, 
+    "top": true,
+    "bullet": {
+   "type": "LightningBulletType",
+    "lifetime": 30,
+    "damage": 5,
+    "width": 8,
+    "status": "unmoving",
+    "statusDuration": 200,
+    "height": 32,
+    "color": "dac87e"
+  }
+ }
+]
+}

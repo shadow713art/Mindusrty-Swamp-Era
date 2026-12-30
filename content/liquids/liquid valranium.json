@@ -1,0 +1,13 @@
+{
+"type": "liquid",
+"name": "Liquid valranium",
+"description": "sdf",
+"color": "edde53",
+"temperature": 1,
+"heatCapacity": 0,
+"viscosity": 0.8,
+"flammability": 0.1,
+"explosiveness": 1,
+"research": "valranium",
+"flameColor": "fff959",
+}

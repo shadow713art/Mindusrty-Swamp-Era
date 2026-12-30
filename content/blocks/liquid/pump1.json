@@ -1,0 +1,30 @@
+{
+"type": "pump",
+"size": 2,
+"liquidCapacity": 10,
+"pumpAmount": 0.3,
+"hasPower": true,
+"consumes": {
+  "power": 0.75
+},
+"requirements": [
+  "hlorolite/100",
+  "brick/20",
+  "silicon/15",
+],
+"category": "liquid",
+"research": {
+    "parent": "core-leaf",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+"researchCost": [
+    "hlorolite/200",
+	"brick/150",
+    "silicon/200",
+],
+}

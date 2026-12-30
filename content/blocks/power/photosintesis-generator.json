@@ -1,0 +1,47 @@
+{
+"type": "ConsumeGenerator",
+"health": 230,
+"itemDuration": 320,
+"size": 2,
+"powerProduction": 0.75,
+"drawer": {
+  "type": "DrawMulti",
+  "drawers": [
+    {
+      "type": "DrawDefault"
+    },
+    {
+      "type": "DrawGlowRegion",
+      "suffix": "-leaf",
+      "color": "409426",
+    },
+  ]
+},
+"consumes": {
+  "items": [
+    "hlorolite/4"
+  ]
+},
+"requirements": [
+  "silver/30",
+  "hlorolite/40"
+  ],
+"category": "power",
+"research": {
+    "parent": "core-leaf",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        },
+		{
+            "type": "SectorComplete",
+            "preset": "Test"
+        },
+    ],
+},
+"researchCost": [
+    "hlorolite/110",
+	"silver/200",
+],
+}

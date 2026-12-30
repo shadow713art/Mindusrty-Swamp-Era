@@ -1,0 +1,14 @@
+{
+"type": "wall",
+"name": "Big Croniumite Wall",
+"description": "no",
+"category": "defense",
+"chanceDeflect": 45,
+"size": 2,
+"armor": 4,
+"health": 3200,
+"requirements": [
+    "croniumite/6",
+],
+"research": "valranium-wall"
+}

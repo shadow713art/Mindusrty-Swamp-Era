@@ -1,0 +1,31 @@
+{
+"type": "PowerNode",
+"health": 1,
+"size": 2,
+"maxNodes": 2,
+"laserRange": 8,
+"laserColor1": "daff05",
+"laserColor2": "b0ca1d",
+"requirements": [
+  "silver/5",
+  "hlorolite/10"
+  ],
+"category": "power",
+"research": {
+    "parent": "photosintesis-generator",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        },
+		{
+            "type": "SectorComplete",
+            "preset": "Test"
+        },
+    ],
+},
+"researchCost": [
+    "hlorolite/100",
+	"silver/40",
+],
+}

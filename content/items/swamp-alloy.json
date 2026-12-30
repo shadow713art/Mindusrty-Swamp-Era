@@ -1,0 +1,14 @@
+{
+"type": "material",
+"name": "swamp-alloy",
+"description": "no",
+"color": "00730b",
+"explosiveness": 0,
+"flammability":  0,
+"radioactivity": 0,
+"charge": 0.5
+"hardness": 5,
+"cost": 1.6,
+"research": "mossfabric",
+"alwaysUnlocked": false
+}

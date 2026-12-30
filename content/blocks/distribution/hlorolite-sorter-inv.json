@@ -1,0 +1,28 @@
+{
+"type": "Sorter",
+"name": "hlorolite-sorter-reverse",
+"description": "no",
+"invert": true,
+"category": "distribution",
+"squareSprite": false,
+"researchCost": [
+    "hlorolite/100",
+	"silver/100",
+],
+"speed": 5,
+"health": 65,
+"requirements": [
+    "hlorolite/4",
+	"silver/4",
+],
+"research": {
+    "parent": "hlorolite-sorter",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

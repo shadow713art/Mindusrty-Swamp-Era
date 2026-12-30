@@ -1,0 +1,25 @@
+{
+"type": "LiquidRouter",
+"name": "Pipe router",
+"description": "no",
+"researchCost": [
+    "silver/200",
+	"brick/50",
+],
+"category": "liquid",
+"health": 100,
+"liquidCapacity": 10,
+"requirements": [
+    "silver/4",
+],
+"research": {
+    "parent": "silver-pipe",
+    "objectives": [
+        {
+            "type": "OnSector",
+            "preset": "Test"
+        }
+    ],
+},
+
+}

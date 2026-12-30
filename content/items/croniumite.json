@@ -1,0 +1,13 @@
+{
+"type": "material",
+"name": "croniumite",
+"description": "no",
+"color": "c45635",
+"explosiveness": 0,
+"flammability":  0.1,
+"radioactivity": 0,
+"hardness": 3,
+"cost": 1.3,
+"research": "salt",
+"alwaysunlocked": false
+}
